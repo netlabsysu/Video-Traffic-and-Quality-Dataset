@@ -1,0 +1,25 @@
+# Captures and statistics
+*.pcap
+*.pcapng
+*.pcap.*
+*.pcapng.*
+*.csv
+
+# Dataset and collector output
+/Dataset/
+/new_captures/
+/Bilibili/
+/YouTube/
+/Netflix/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
