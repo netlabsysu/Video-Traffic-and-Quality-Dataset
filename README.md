@@ -1,6 +1,7 @@
 # Video Traffic and Quality Dataset
 
 This repository accompanies the following paper. When using these codes and data, please provide a reference to the article:
+
 J. Deng, H. Shi, Y. Xie and S. Tang, "A Proactive Video Quality Perception Approach Based on Network Traffic Behavior," in IEEE Transactions on Networking, doi: 10.1109/TON.2026.3766378. 
 
 ## Research Overview
