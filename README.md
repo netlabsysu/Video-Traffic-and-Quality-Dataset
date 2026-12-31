@@ -16,7 +16,7 @@ To support experimental evaluation, we develop a cross-platform data collection 
 
 The full dataset will be hosted separately because of its size.
 
-**Dataset download:** The dataset will be made publicly available soon.
+**Dataset download:** We are processing approval procedures for releasing the datasets. They will be made publicly available soon.
 
 To record your own sessions, see [Collecting new data](#collecting-new-data). The directory layout and reading example below describe the full dataset.
 
